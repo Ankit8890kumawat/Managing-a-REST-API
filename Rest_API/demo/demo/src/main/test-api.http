@@ -1,0 +1,56 @@
+
+###POST API
+
+POST http://localhost:8080/api/AddStudent
+Content-Type: application/json
+
+{
+"name":"Kalu beti",
+"mail":"kaulramkumawat@gmail.com"
+}
+
+### POST API
+POST http://localhost:8080/api/AddStudent
+Content-Type: application/json
+
+{
+  "name": "NarenderKumawat",
+  "mail": "narenderkumawat1809@gmail.com"
+}
+
+
+### Post API
+
+POST http://localhost:8080/api/AddStudent
+Content-Type: application/json
+
+{
+"name":"ANkit Kumawat",
+"mail": "ankitkumawat1809@gmail.com"
+}
+
+
+### Get API
+GET http://localhost:8080/api/student
+
+### PUT API
+PUT http://localhost:8080/api/Putmap/6
+Content-Type: application/json
+
+{
+  "name": "Ankit Kumawat",
+  "mail": "ankitkumawat1809@gmail.com"
+}
+
+
+###Patch API
+PATCH http://localhost:8080/api/patch/6
+Content-Type: application/json
+
+{
+  "mail": "mushkan@gmail.com"
+}
+
+
+###Delete API
+DELETE http://localhost:8080/api/DeleteMaping/8
